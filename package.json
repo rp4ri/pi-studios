@@ -1,0 +1,32 @@
+{
+  "name": "pi-studios",
+  "version": "1.0.0",
+  "description": "Design, dev, marketing, and sales studios for the pi coding agent — ported from the claude-local-marketplace plugins.",
+  "keywords": [
+    "pi-package",
+    "design",
+    "dev",
+    "marketing",
+    "sales",
+    "skills",
+    "prompts"
+  ],
+  "pi": {
+    "skills": [
+      "./design-studio/skills",
+      "./dev-studio/skills",
+      "./marketing-studio/skills",
+      "./sales-studio/skills"
+    ],
+    "prompts": [
+      "./design-studio/prompts",
+      "./dev-studio/prompts",
+      "./marketing-studio/prompts",
+      "./sales-studio/prompts"
+    ],
+    "extensions": [
+      "./design-studio/extensions",
+      "./dev-studio/extensions"
+    ]
+  }
+}
